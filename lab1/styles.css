@@ -1,0 +1,33 @@
+body {
+    background: #000000;
+    color: rgb(210, 206, 198);
+    font-family: Arial;
+}
+
+div {
+    margin: 20px;
+}
+
+a {
+    color: lightblue;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+td, th {
+    border: 1px solid white;
+    padding: 8px;
+}
+
+tr:nth-child(odd) {
+    background: #aa0000;
+}
+
+@media (max-width: 600px) {
+    body {
+        font-size: 14px;
+    }
+}
+
