@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторная работа №2 — БЭМ Верстка</title>
+  <link rel="stylesheet" href="reset_css.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header__container">
+      <nav class="header__nav">
+        <ul class="header__menu">
+          <li class="header__menu-item"><a href="#hero" class="header__menu-link header__menu-link--active">Главная</a></li>
+          <li class="header__menu-item"><a href="#features" class="header__menu-link">Преимущества</a></li>
+          <li class="header__menu-item"><a href="#services" class="header__menu-link">Услуги</a></li>
+          <li class="header__menu-item"><a href="#about" class="header__menu-link">О нас</a></li>
+          <li class="header__menu-item"><a href="#contact" class="header__menu-link">Контакты</a></li>
+        </ul>
+      </nav>
+      <a href="#contact" class="button header__button">Связаться</a>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="hero" id="hero">
+      <div class="hero__container">
+        <div class="hero__content">
+          <h1 class="hero__title">Современная веб-разработка по методологии БЭМ</h1>
+          <p class="hero__subtitle">Учебный макет для выполнения лабораторной работы №2. Чистая структура, семантическая разметка и адаптивность.</p>
+          <div class="hero__actions">
+            <a href="#contact" class="button button--primary">Начать проект</a>
+            <a href="#features" class="button">Узнать больше</a>
+          </div>
+        </div>
+        <div class="hero__image-wrapper">
+          <img src="img/hero-image.jpg" alt="Иллюстрация веб-разработки" class="hero__image">
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <div class="features__container">
+        <div class="features__header">
+          <h2 class="features__title">Почему выбирают нас</h2>
+          <p class="features__description">Основные принципы и преимущества нашего подхода к верстке</p>
+        </div>
+        <div class="features__grid">
+          <article class="features__card">
+            <h3 class="features__card-title">Чистый БЭМ</h3>
+            <p class="features__card-text">Использование методологии БЭМ обеспечивает масштабируемость и независимость блоков.</p>
+          </article>
+
+          <article class="features__card">
+            <h3 class="features__card-title">Быстрая загрузка</h3>
+            <p class="features__card-text">Оптимизированные графические форматы (SVG, WebP) для максимальной производительности.</p>
+          </article>
+
+          <article class="features__card">
+            <h3 class="features__card-title">Адаптивность</h3>
+            <p class="features__card-text">Интерфейс отлично отображается на любых устройствах — от смартфонов до ПК.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about__container">
+        <h2 class="about__title">О нас</h2>
+        <p class="about__text">Мы — команда разработчиков, которая превращает идеи в аккуратные и быстрые сайты. Каждый проект мы собираем по методологии БЭМ — поэтому код легко читать, поддерживать и расширять.</p>
+        <p class="about__text">Эта страница — учебный макет: на ней можно посмотреть, как выглядят семантическая разметка, переиспользуемые блоки и адаптивная верстка на практике.</p>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="services__container">
+        <div class="services__header">
+          <h2 class="services__title">Наши услуги</h2>
+          <p class="services__description">Решения любой сложности под ваши задачи</p>
+        </div>
+        <div class="services__list">
+          <div class="services__item">
+            <h3 class="services__item-title">Адаптивная верстка</h3>
+            <p class="services__item-text">Создание кроссбраузерной и адаптивной верстки по макету Figma или Sketch.</p>
+            <span class="services__price">от 5 000 ₽</span>
+          </div>
+          <div class="services__item">
+            <h3 class="services__item-title">Frontend-разработка</h3>
+            <p class="services__item-text">Разработка интерактивных веб-приложений с использованием современных JS-фреймворков.</p>
+            <span class="services__price">от 15 000 ₽</span>
+          </div>
+          <div class="services__item">
+            <h3 class="services__item-title">Оптимизация и SEO</h3>
+            <p class="services__item-text">Ускорение загрузки страниц, валидация кода и внутренняя SEO-подготовка.</p>
+            <span class="services__price">от 8 000 ₽</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="contact__container">
+        <div class="contact__wrapper">
+          <div class="contact__info">
+            <h2 class="contact__title">Остались вопросы?</h2>
+            <p class="contact__text">Заполните форму, и мы свяжемся с вами в ближайшее время для обсуждения проекта.</p>
+          </div>
+          <form class="contact__form" action="#" method="POST">
+            <div class="contact__field">
+              <label for="name" class="contact__label">Ваше имя</label>
+              <input type="text" id="name" name="name" class="contact__input" placeholder="Иван Иванов" required>
+            </div>
+            <div class="contact__field">
+              <label for="email" class="contact__label">Ваш Email</label>
+              <input type="email" id="email" name="email" class="contact__input" placeholder="example@domain.com" required>
+            </div>
+            <div class="contact__field">
+              <label for="message" class="contact__label">Сообщение</label>
+              <textarea id="message" name="message" class="contact__textarea" placeholder="Опишите вашу задачу..."></textarea>
+            </div>
+            <button type="submit" class="button button--primary">Отправить форму</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__container">
+      <nav class="footer__nav">
+        <a href="#hero" class="footer__link">Главная</a>
+        <a href="#features" class="footer__link">Преимущества</a>
+        <a href="#services" class="footer__link">Услуги</a>
+        <a href="#contact" class="footer__link">Контакты</a>
+      </nav>
+      <p class="footer__copyright">© 2026 Учебный проект. Лабораторная работа №2.</p>
+    </div>
+  </footer>
+</body>
+</html>
