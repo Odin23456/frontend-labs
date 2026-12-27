@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторная работа 3</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="wrap header__inner">
+      <a class="logo" href="#top">ЛР<span>3</span></a>
+      <nav class="nav">
+        <a href="#form">Задание 1</a>
+        <a href="#slider">Задание 2</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap" id="top">
+    <section class="section" id="form">
+      <h1>Задание 1. Таблица и форма</h1>
+      <p class="lead">Добавление и удаление строк, проверка полей и сохранение в localStorage.</p>
+
+      <div class="grid">
+        <form class="card form" id="userForm" novalidate>
+          <h2>Добавить запись</h2>
+
+          <div class="field">
+            <label for="name">Имя</label>
+            <input id="name" name="name" type="text" placeholder="Иван Ivanov" required>
+            <span class="error" id="nameError"></span>
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="text" placeholder="ivan@example.ru" required>
+            <span class="error" id="emailError"></span>
+          </div>
+
+          <div class="field">
+            <label for="phone">Телефон</label>
+            <input id="phone" name="phone" type="tel" placeholder="+7 999 123-45-67" required>
+            <span class="error" id="phoneError"></span>
+          </div>
+
+          <button class="button button--primary" type="submit">Добавить</button>
+          <p class="form__status" id="formStatus" role="status"></p>
+        </form>
+
+        <div class="card">
+          <h2>Данные <span class="count" id="rowCount"></span></h2>
+          <div class="table-wrap">
+            <table id="dataTable">
+              <thead>
+                <tr>
+                  <th>Имя</th>
+                  <th>Email</th>
+                  <th>Телефон</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody id="tableBody"></tbody>
+            </table>
+          </div>
+          <button class="button button--ghost" id="resetBtn" type="button">Сбросить к исходным</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="slider">
+      <h1>Задание 2. Слайдер</h1>
+      <p class="lead">4 слайда, кнопки «Назад» и «Вперёд», автопереключение каждые 5 секунд и цикличность.</p>
+
+      <div class="slider card">
+        <div class="slider__viewport">
+          <div class="slider__track" id="sliderTrack">
+            <div class="slide slide--1">
+              <span class="slide__tag">Слайд 1 из 4</span>
+              <h2>Простой HTML</h2>
+              <p>Структура страницы собирается из обычных тегов без сборщиков и фреймворков.</p>
+            </div>
+            <div class="slide slide--2">
+              <span class="slide__tag">Слайд 2 из 4</span>
+              <h2>Аккуратный CSS</h2>
+              <p>Сетка, отступы и цвета задаются в одном файле стилей.</p>
+            </div>
+            <div class="slide slide--3">
+              <span class="slide__tag">Слайд 3 из 4</span>
+              <h2>Ванильный JavaScript</h2>
+              <p>Валидация формы, таблица и слайдер работают без сторонних библиотек.</p>
+            </div>
+            <div class="slide slide--4">
+              <span class="slide__tag">Слайд 4 из 4</span>
+              <h2>Сохранение состояния</h2>
+              <p>Строки таблицы не пропадают после перезагрузки страницы.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="slider__controls">
+          <button class="button" id="prevBtn" type="button" aria-label="Назад">‹</button>
+          <span class="slider__counter" id="slideCounter">1 / 4</span>
+          <button class="button" id="nextBtn" type="button" aria-label="Вперёд">›</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">© 2026 Лабораторная работа 3</footer>
+  <script src="script.js"></script>
+</body>
+</html>
