@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ТеплоДом Омск — радиаторы отопления для квартиры и дома. Каталог, цены, доставка по Омску." />
+  <title>ТеплоДом Омск — радиаторы отопления</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="ico-radiator" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M10 10h44M10 54h44" />
+      <path d="M16 10v44M25 10v44M34 10v44M43 10v44M52 10v44" />
+      <path d="M10 40H5M54 24h5" />
+    </symbol>
+  </svg>
+
+  <header class="header">
+    <div class="wrap header__inner">
+      <a class="logo" href="#top">ТЕПЛО<span>ДОМ</span> <small>Омск</small></a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#catalog">Каталог</a>
+        <a href="#benefits">Преимущества</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="cart">Корзина: <strong id="cartCount">0</strong></div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="wrap hero">
+      <div>
+        <h1>Радиаторы для дома в Омске</h1>
+        <p class="lead">Подберём радиаторы по площади комнаты и типу отопления. Доставка по Омску и области, гарантия на всю продукцию.</p>
+
+        <div class="actions">
+          <a class="button button--primary" href="#catalog">Перейти в каталог</a>
+          <button class="button" id="refreshRate" type="button">Обновить курс</button>
+        </div>
+
+        <div class="rate" id="rateBox" data-state="loading" role="status" aria-live="polite">
+          <span class="rate__dot" aria-hidden="true"></span>
+          <strong class="rate__value" id="rateValue">—</strong>
+          <span class="rate__text" id="rateText">Узнаём актуальный курс…</span>
+          <span class="rate__note" id="rateNote"></span>
+        </div>
+      </div>
+
+      <div class="hero__picture" aria-hidden="true">
+        <svg class="hero__icon"><use href="#ico-radiator"></use></svg>
+        <p>Гарантия 10 лет · доставка за 1 день</p>
+      </div>
+    </section>
+
+    <section class="wrap section" id="catalog">
+      <h2>Популярные модели</h2>
+      <div class="products">
+        <article class="product">
+          <div class="product__icon"><svg><use href="#ico-radiator"></use></svg></div>
+          <h3>Ритал Стандарт 600</h3>
+          <p>Стальной панельный · 12 секций</p>
+          <p>До 18 м²</p>
+          <div class="product__bottom">
+            <strong>12 490 ₽</strong>
+            <button class="button button--small" type="button" data-name="Ритал Стандарт 600">В корзину</button>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="product__icon"><svg><use href="#ico-radiator"></use></svg></div>
+          <h3>Термо Алюминий 800</h3>
+          <p>Алюминиевый · 10 секций</p>
+          <p>До 20 м²</p>
+          <div class="product__bottom">
+            <strong>15 750 ₽</strong>
+            <button class="button button--small" type="button" data-name="Термо Алюминий 800">В корзину</button>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="product__icon"><svg><use href="#ico-radiator"></use></svg></div>
+          <h3>Глобо Элит 500</h3>
+          <p>Чугунный · 8 секций</p>
+          <p>До 14 м²</p>
+          <div class="product__bottom">
+            <strong>18 900 ₽</strong>
+            <button class="button button--small" type="button" data-name="Глобо Элит 500">В корзину</button>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="product__icon"><svg><use href="#ico-radiator"></use></svg></div>
+          <h3>Компакт 300</h3>
+          <p>Стальной · 6 секций</p>
+          <p>До 9 м²</p>
+          <div class="product__bottom">
+            <strong>8 990 ₽</strong>
+            <button class="button button--small" type="button" data-name="Компакт 300">В корзину</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" id="benefits">
+      <h2>Почему выбирают нас</h2>
+      <div class="benefits">
+        <div class="benefit">
+          <h3>Подбор по площади</h3>
+          <p>Рассчитаем нужную мощность с учётом комнаты и системы отопления.</p>
+        </div>
+        <div class="benefit">
+          <h3>Гарантия 10 лет</h3>
+          <p>Работаем с проверенными производителями и подтверждаем гарантию документами.</p>
+        </div>
+        <div class="benefit">
+          <h3>Доставка по Омску</h3>
+          <p>По городу — бесплатно в день заказа, в область — через перевозчика.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="contacts">
+      <h2>Оставить заявку</h2>
+      <div class="contacts">
+        <div>
+          <p>Напишите контакты — перезвоним и назовём цену с доставкой.</p>
+          <p><strong>Телефон:</strong> 8 (383) 200-00-00</p>
+          <p><strong>Адрес:</strong> г. Омск, ул. Ленина, 12</p>
+        </div>
+        <form class="form" id="contactForm">
+          <label>Имя<input type="text" name="name" placeholder="Иван" required /></label>
+          <label>Телефон<input type="tel" name="phone" placeholder="+7 999 123-45-67" required /></label>
+          <button class="button button--primary" id="submitRequest" type="button">Отправить</button>
+          <p class="form__status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">© 2026 ТеплоДом Омск · Сделано на чистом JS и fetch</footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
