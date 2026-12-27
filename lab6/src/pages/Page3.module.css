@@ -1,0 +1,44 @@
+.page {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+h1 {
+  color: #2c3e50;
+  margin-top: 0;
+}
+
+.loading {
+  padding: 20px;
+  text-align: center;
+  color: #555;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+}
+
+li:last-child {
+  border-bottom: none;
+}
+
+li strong {
+  color: #3498db;
+}
+
+@media (max-width: 600px) {
+  .page {
+    margin: 20px;
+    padding: 20px;
+  }
+}
